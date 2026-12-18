@@ -32,3 +32,4 @@ print(remove(text))
 ![Output](Strings-Accept%20a%20string%20and%20remove%20the%20nth%20index%20value%20from%20the%20string.png)
 
 ## Result
+Thus the program is successfully executed.
