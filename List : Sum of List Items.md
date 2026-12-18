@@ -19,3 +19,4 @@ print("Sum of list items:", total)
 ![Output](List-Sum%20of%20List%20Items.png)
 
 ## Result
+Thus the program is successfully executed.
